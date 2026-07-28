@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://willie-yes100.github.io/feifei-tainan-policy/sitemap.xml

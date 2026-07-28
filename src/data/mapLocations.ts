@@ -1,0 +1,58 @@
+import type { MapLocation } from "../types/policy";
+
+export const mapLocations: MapLocation[] = [
+  {
+    id: "houbi",
+    name: "後壁",
+    region: "溪北",
+    description: "花卉生技、智慧農業與親子特色場域的重要落點。",
+    policyIds: ["technology", "agriculture", "family"],
+    x: 51,
+    y: 12,
+  },
+  {
+    id: "coastal",
+    name: "沿海地區",
+    region: "溪北至海線",
+    description: "農漁產業升級、冷鏈加工與旅遊路線串聯。",
+    policyIds: ["agriculture", "tourism", "transportation"],
+    x: 27,
+    y: 34,
+  },
+  {
+    id: "stsp",
+    name: "南部科學園區",
+    region: "善化・新市",
+    description: "半導體先進製程、供應鏈與工程人才發展核心。",
+    policyIds: ["technology", "transportation", "welfare"],
+    x: 60,
+    y: 45,
+  },
+  {
+    id: "north-district",
+    name: "台南北區",
+    region: "府城生活圈",
+    description: "特色公園、全齡照顧與生活服務示範場域。",
+    policyIds: ["family", "welfare", "culture"],
+    x: 48,
+    y: 64,
+  },
+  {
+    id: "historic-city",
+    name: "府城街區",
+    region: "中西區・安平",
+    description: "文化開箱、美食品牌與城市觀光的核心舞台。",
+    policyIds: ["tourism", "culture", "food"],
+    x: 36,
+    y: 75,
+  },
+  {
+    id: "shaalun",
+    name: "沙崙智慧綠能科學城",
+    region: "歸仁",
+    description: "綠能、智慧科技與跨區交通的南端節點。",
+    policyIds: ["technology", "transportation"],
+    x: 69,
+    y: 88,
+  },
+];
